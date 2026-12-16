@@ -1,11 +1,13 @@
 <div align="center">
   <img src="images/logo.svg" alt="BoltShare Logo" width="96" height="96" />
   <h1>BoltShare</h1>
-  <p>A fast, offline file-sharing app for Windows and Android to transfer files directly over local Wi-Fi.</p>
+  <p>Fast offline file and folder sharing over local Wi-Fi without internet or accounts.</p>
   <p>
-    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows 10 / 11 (64-bit)" />
-    <img src="https://img.shields.io/badge/Installer-Windows%20Setup-22c55e?style=for-the-badge" alt="Installer: Windows Setup" />
-    <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform: Android 8.0+" />
+    <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11 64-bit" />
+    <img src="https://img.shields.io/badge/Windows%20Setup-Per--User%20Installer-22c55e?style=for-the-badge" alt="Windows Setup" />
+  </p>
+  <p>
+    <a href="https://github.com/DinethPansiluW/BoltShare/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD%20LATEST%20VERSION-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest version" height="56" /></a>
   </p>
 </div>
 
@@ -13,48 +15,37 @@
 
 ## Overview
 
-**BoltShare** is available for both Windows and Android, letting you move photos, videos, documents, and entire folders directly over your local Wi-Fi network without internet access, accounts, or cloud uploads. It combines adaptive multi-stream transfers, synchronized live progress across both devices, multi-receiver queues, and QR code sharing for quick pairing. You control everything from a clean five-tab interface with optional 4-digit PIN protection and English or Sinhala display text.
+**BoltShare** lets you send photos, videos, documents, text snippets, and complete folders directly over your local Wi-Fi network without internet access, logins, or cloud uploads. You can transfer between Windows PCs, phones, or any device with a web browser using QR codes, local links, and live transfer progress. Every preference stays saved locally on your computer with optional 4-digit PIN protection.
 
 ---
 
 ## Screenshots
 
-### Windows
+<div align="center">
 
-| Home | Select Files | Choose Receiver |
+| Main Screen | Send Files | Receive Screen |
 | :---: | :---: | :---: |
-| <img src="images/home.jpg" alt="BoltShare Windows Home screen with Send, Receive, Browser Share, and Lazy Mode controls" width="270" /> | [MISSING_IMAGE: Select Files] | <img src="images/send.jpg" alt="BoltShare Windows Choose Receiver screen showing multi-device Wi-Fi selection" width="270" /> |
+| <img src="images/main-screen.png" width="270" alt="Main Screen" /> | <img src="images/send-screen.png" width="270" alt="Send Files" /> | <img src="images/receive-screen.png" width="270" alt="Receive Screen" /> |
+| Home screen with Send, Receive, Browser Share, and About | Queue files or folders and pick receivers | View your Session PIN and local QR code |
 
-| Receive | Live Transfer | Browser Share |
-| :---: | :---: | :---: |
-| <img src="images/receive.jpg" alt="BoltShare Windows Receive screen with editable 4-digit Session PIN and QR code" width="270" /> | <img src="images/transfer.jpg" alt="BoltShare Windows Live Transfer screen with circular progress ring, speed graph, and file progress list" width="270" /> | [MISSING_IMAGE: Browser Share] |
+| Settings | Lazy Mode Menu |
+| :---: | :---: |
+| <img src="images/settings-screen.png" width="270" alt="Settings" /> | <img src="images/lazy-mode-menu.png" width="270" alt="Lazy Mode Menu" /> |
+| Manage save folder, theme, streams, and privacy options | Lazy Mode prompt explaining instant trusted-device auto-accept |
 
-| History | Pairing | VPN & Firewall Help |
-| :---: | :---: | :---: |
-| [MISSING_IMAGE: History] | [MISSING_IMAGE: Pairing] | [MISSING_IMAGE: VPN & Firewall Help] |
-
-| Settings & About |
-| :---: |
-| [MISSING_IMAGE: Settings & About] |
-
-### Android
-
-| Android Screens |
-| :---: |
-| [MISSING_IMAGE: Android screens] |
+</div>
 
 ---
 
 ## Features
 
-- **Offline Local Wi-Fi Transfers** — Send files and folders of any size directly between nearby Windows PCs and Android phones with no internet connection or cloud storage required.
-- **Available on Android** — Use the same five-tab experience on your phone with QR code camera scanning, Android Share Sheet receiving, background transfer notifications, and direct save-folder opening.
-- **Multi-Receiver Sending** — Select multiple nearby devices at once and send queued files to each receiver in sequence from a single screen.
-- **Synchronized Live Progress & Speed Gauge** — View matching percentages, live transfer speed, throughput curve, and remaining time across both devices until saving completes.
-- **Safe Defaults & Two-Way Cancel** — Auto-accept (Lazy Mode), 4-digit PIN protection, encrypted local mode, and extra file integrity verification are off by default, and canceling from either side stops both devices immediately without clearing your selected files.
-- **Remembered Preferences** — Automatically saves your device name, dark or light theme, custom save folder, local port, parallel stream limit, trusted devices, and privacy toggles between sessions.
-- **VPN-Aware Discovery & Built-In Speed Test** — Discovers nearby devices across physical Wi-Fi adapters with reverse-connect fallback, Bluetooth fallback, local QR link sharing, and a built-in network speed test.
-- **Clean Per-User Windows Installer** — Installs for your current Windows account with no administrator prompt, creates Desktop and Start Menu shortcuts, updates existing installs in place, and uninstalls cleanly without touching unrelated files.
+- **Direct Local Wi-Fi Sharing** — Send files and complete folders directly between nearby devices at full local network speed without internet.
+- **Folder Structure Preserved** — Transfer whole folders with all nested subfolders and files kept organized on the receiving device.
+- **No-App Browser Sharing** — Share files or open a receiver link from any phone, tablet, or computer web browser via QR code or local URL.
+- **Quick Text Share & Multi-Receiver Queue** — Send instant clipboard text clips or queue files to multiple nearby receivers from one screen.
+- **Live Speed Gauge & Synchronized Progress** — Track real-time transfer speed, throughput graph, remaining time, and instant two-way cancel.
+- **Privacy Controls & Remembered Settings** — Toggle Lazy Mode auto-accept, 4-digit Session PIN protection, dark or light theme, save folder, and parallel streams.
+- **Clean Windows Installer** — Per-user install with no administrator rights, Desktop and Start Menu shortcuts, and a smart install folder: installs straight into an empty folder, creates its own app folder if the chosen folder already has other files, and if an older version is found in the chosen folder it removes the old version completely and installs the new one, keeping your settings.
 
 ---
 
@@ -63,38 +54,32 @@
 | Key | Action |
 | :---: | :--- |
 | **`Enter`** | Save the 4-digit Session PIN while editing it on the Receive screen |
-| **`Escape`** | Cancel editing the 4-digit Session PIN and keep the current value |
+| **`Escape`** | Cancel editing the 4-digit Session PIN and keep the current PIN |
+| **`Ctrl` + `Enter`** / **`Cmd` + `Enter`** | Send typed text on the Send Text screen |
 
 ---
 
 ## Download & Installation
 
-Download the latest installer for your device from the **Releases** page:
+Download the latest Windows installer from the [Releases page](https://github.com/DinethPansiluW/BoltShare/releases/latest).
 
-- **Windows Installer (`Setup.exe`)**
-  - Installs per-user into your local app folder with no administrator rights required.
-  - Creates Desktop and Start Menu shortcuts for quick access.
-  - Automatically closes any running copy of BoltShare during updates or uninstall, retrying safely if a file is in use.
-  - Registers under **Windows Installed Apps** for a clean uninstall that removes only installer-created files.
-  - If the app is already installed, the installer detects your existing install location and updates it in place, keeping your settings. For a new install, it installs directly into an empty folder you choose. If your chosen folder already contains files, it automatically creates a new app folder inside it, so your existing files are never touched.
-- **Android App (`.apk`)**
-  - Download the `.apk` file from the **Releases** page directly on your Android phone.
-  - Open the downloaded file from your browser or file manager.
-  - If Android prompts you, allow installation from that browser or file manager for your device.
-  - Tap **Install** and open BoltShare from your app drawer.
+- **Windows Installer (`.exe`)**
+  - Installs for your Windows user account with no administrator rights needed.
+  - Adds Desktop and Start Menu shortcuts and closes any running copy during updates or removal.
+  - Appears in Windows Installed Apps for clean removal.
+  - If an older version is found in the folder you choose, the installer removes the old version's files and installs the new version there, keeping your settings. For a new install, it installs directly into an empty folder. If your chosen folder already contains other files, it automatically creates a new app folder inside it, so your own files are never touched.
 
-> **System Requirements (Windows):** Windows 10 or Windows 11 (64-bit).
-> **System Requirements (Android):** Android 8.0 or later.
+**System Requirements:** Windows 10 or Windows 11 (64-bit).
 
 ---
 
 ## Developer
 
-Created by **Dineth Pansilu Wickramasinghe** (`@DinethPansiluW`)
+**Dineth Pansilu Wickramasinghe** (`@DinethPansiluW`)
 
-- **GitHub:** [github.com/DinethPansiluW](https://github.com/DinethPansiluW)
-- **LinkedIn:** [linkedin.com/in/dinethpansiluw](https://www.linkedin.com/in/dinethpansiluw)
-- **Telegram:** [t.me/DinethPansiluW](https://t.me/DinethPansiluW)
-- **Instagram:** [instagram.com/DinethPansiluW](https://instagram.com/DinethPansiluW)
-- **Facebook:** [facebook.com/DinethPansiluW](https://facebook.com/DinethPansiluW)
-- **WhatsApp:** [wa.me/DinethPansiluW](https://wa.me/DinethPansiluW)
+- **GitHub:** [https://github.com/DinethPansiluW](https://github.com/DinethPansiluW)
+- **LinkedIn:** [https://www.linkedin.com/in/dinethpansiluw](https://www.linkedin.com/in/dinethpansiluw)
+- **Telegram:** [https://t.me/DinethPansiluW](https://t.me/DinethPansiluW)
+- **Instagram:** [https://instagram.com/DinethPansiluW](https://instagram.com/DinethPansiluW)
+- **Facebook:** [https://facebook.com/DinethPansiluW](https://facebook.com/DinethPansiluW)
+- **WhatsApp:** [https://wa.me/DinethPansiluW](https://wa.me/DinethPansiluW)
